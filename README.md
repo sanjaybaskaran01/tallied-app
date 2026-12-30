@@ -1,6 +1,6 @@
 # Tallied
 
-**Split any bill, with anyone.** An iPhone app that works out who owes whom.
+**Split any bill, with anyone.** An iPhone app that works out who owes whom. **Coming soon to iPhone, in beta now.**
 
 ### [Try it in your browser →](https://tallied.sanjaybaskaran.com)
 
@@ -33,6 +33,6 @@ A few decisions that shaped it:
 
 ## Status
 
-In use on real iPhones and still being worked on. It isn't on the App Store yet. The source is in a private repository; this page is the introduction.
+In beta on real iPhones, and coming soon to the App Store. Until then, [try the demo](https://tallied.sanjaybaskaran.com). The source is in a private repository; this page is the introduction.
 
 Made by [Sanjay Baskaran](https://sanjaybaskaran.tech).
